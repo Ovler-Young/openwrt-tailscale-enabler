@@ -1,6 +1,6 @@
 # Tailscale on OpenWRT
 
-<!-- LATEST_VERSION:v1.106.3 -->
+<!-- LATEST_VERSION:v1.106.4 -->
 
 1. Extract the contents of root to your filesystem root:
 ```
